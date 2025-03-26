@@ -3,7 +3,7 @@ This is a mod meant to add a mage/spellcaster playstyle to Minecraft that is eas
 
 ## Basics
 ### Wands
-You can craft a wand using a stick, an amethyst shard, and one additional material that determines the tier. Like vanilla Minecraft tools, the wands range from wooden to Netherite. A basic unenchanted wand will fire a magic projectile that is unaffected by gravity, but moves slowly and has a range of only 20 blocks before it disappears. This can make it hard to hit moving projectiles. The wand does not take any ammunition to fire, instead, it has a short cooldown after each use. 
+You can craft a wand using a stick, an amethyst shard, and one additional material that determines the tier. Like vanilla Minecraft tools, the wands range from wooden to Netherite. A basic unenchanted wand will fire a magic projectile that is unaffected by gravity, but moves slowly and has a range of only 20 blocks before it disappears. This can make it hard to hit moving targets. The wand does not take any ammunition to fire, instead, it has a short cooldown after each use. 
 
 ### Tomes
 You can craft a tome using a book, an amethyst shard, and three of the additional material that determines the tier. Tomes come in tiers from leather (their wood equivalent) to Netherite. A basic unenchanted tome will, upon use, create a short burst of magic that knocks away nearby entities, including projectiles. They can be used instantly, but cannot be held up continuously, like shields, and blocking projectiles may require good reaction time. Like wands, they have a short cooldown after each use. Each enchantment applied to a tome increases the amount of durability it uses by 1, as well as the duration of its cooldown.
