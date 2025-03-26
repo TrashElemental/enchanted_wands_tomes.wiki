@@ -9,7 +9,7 @@ You can craft a wand using a stick, an amethyst shard, and one additional materi
 You can craft a tome using a book, an amethyst shard, and three of the additional material that determines the tier. Tomes come in tiers from leather (their wood equivalent) to Netherite. A basic unenchanted tome will, upon use, create a short burst of magic that knocks away nearby entities, including projectiles. They can be used instantly, but cannot be held up continuously, like shields, and blocking projectiles may require good reaction time. Like wands, they have a short cooldown after each use. Each enchantment applied to a tome increases the amount of durability it uses by 1, as well as the duration of its cooldown.
 
 ## Enchantments
-Wands and Tomes gain additional effects based on which enchantments they have. Each tier of item can only have a set number of enchantments applied to it (through anvils and enchanted books, anyway, you might still get lucky when using an Enchanting Table.) These effects, along with a short description, will be displayed if you hold shift while hovering over the item. Below is a list of what each enchantment will do for wands and tomes. Almost all of these effects are improved with higher enchantment levels, and enchantments that have the same effect will count together towards improving the effect.
+Wands and Tomes gain additional effects based on which enchantments they have. Each tier of item can only have a set number of enchantments applied to it (through anvils and enchanted books, anyway, you might still get lucky when using an Enchanting Table.) These effects, along with a short description, will be displayed if you hold shift while hovering over the item. Below is a list of what each enchantment will do for wands and tomes. Almost all of these effects are improved with higher enchantment levels, and enchantments that have the same effect will count together towards improving the effect. 
 
 <details>
   <summary>List</summary>
@@ -68,10 +68,10 @@ When the teleport effect (Swift Sneak, Soul Speed) and dash effect (Riptide, Pie
 </details>
 
 ## Mod Compatibility
-Enchanted Wands & Tomes adds unique wands and tomes for several mods, with many more planned, that can be crafted using items and methods from those mods. Most of these wands have effects pre-built into them, and some have unique special effects. Compat wands and tomes will only appear in the Wands & Tomes creative mode tab if the corresponding mod is installed. Below is a list of mods that have wands and tomes added using their materials.
+Enchanted Wands & Tomes adds unique wands and tomes for several mods, with many more planned, that can be crafted using items and methods from those mods. Most of these wands have effects pre-built into them, and some have unique special effects. Compat wands and tomes will only appear in the Wands & Tomes creative mode tab if the corresponding mod is installed. Below is a list of mods that have wands and tomes added using their materials, as well as a list of mods that have their enchantments added to tags that allow them to grant effects to wands and tomes.
 
 <details>
-  <summary>List</summary>
+  <summary>List of modded material wands and tomes</summary>
 
 * Nature's Aura (Botanist)
 * Simple Corinthium (Corinthium)
@@ -81,6 +81,7 @@ Enchanted Wands & Tomes adds unique wands and tomes for several mods, with many 
 * Forbidden And Arcanus (Draco Arcanus)
 * Oreganized (Electrum)
 * Botania (Manasteel, Elementium, Terrasteel)
+* Mythic Botany (Alfsteel)
 * Sons Of Sins (Ether, Flesh, Sinful)
 * Twilight Forest (Fiery, Knightmetal, Steeleaf, Ironwood)
 * Aether (Skyroot, Holystone, Gravitite, Zanite)
@@ -89,11 +90,43 @@ Enchanted Wands & Tomes adds unique wands and tomes for several mods, with many 
 * Aquaculture (Neptunium)
 * RealmRPG: Creep & Crop (Pumpkin)
 * Deeper & Darker (Warden)
+* Rats (Oratchalcum, requires Ratlantis to be enabled)
+* Ice and Fire (Dragonbone, Dragonbone Fire/Ice/Lightning, Dragonsteel Fire/Ice/Lightning, Desert/Jungle Myrmex Chitin)
+* Seeds (Sharp Leaf)
+* Organics (Kuko, Venomite, Iridite, Endium)
+* Mystical Agriculture (Inferium, Prudentium, Tertium, Imperium, Supremium)
+* Allthemodium (Allthemodium, Vibranium, Unobtainium)
+* Biome Makeover (Illunite)
+* Blaze Gear (Brimsteel)
 * Various (Silver)
 
 ...And more to come!
 
 </details>
+
+<details>
+  <summary>List of enchantment-compatible mods</summary>
+
+* Soul Bound Enchantment
+* Haste Enchantment
+* Life Steal Enchantment
+* Speed Enchantment 
+* Magic Combat Wands
+* Mo' Enchantments
+* More Curses
+* Dungeons Enchantments
+* Mystical Agriculture
+* Reliquary
+* Ars Nouveau
+* Ars Elemental
+* Enlightened End
+* Fins and Tails
+* Alex's Mobs
+
+...And more to come!
+
+</details>
+
 
 If you would like to make your enchantment compatible with a modded effect, look in the resources folder of the code for the enchantment tags, and add yours to an 'enchanted_wands_tomes' tag like so:
 
