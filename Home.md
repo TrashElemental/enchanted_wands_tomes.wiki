@@ -1,5 +1,5 @@
 # Enchanted: Wands & Tomes!
-This is a mod meant to add a mage/spellcaster playstyle to Minecraft that is easy to pick up and master, non-intrusive, and vanilla-friendly manner. This mod adds two new sets of tools, Wands and Tomes. Each of these has an effect on use, a magic projectile for the wand, and a defensive knockback for the tome. Wands and Tomes can accept any vanilla Minecraft enchantment, and will gain special effects based on which ones they have.
+This is a mod meant to add a mage/spellcaster playstyle to Minecraft that is easy to pick up and master, non-intrusive, and vanilla-friendly. This mod adds two new sets of tools, Wands and Tomes. Each of these has an effect on use, a magic projectile for the wand, and a defensive knockback for the tome. Wands and Tomes can accept any vanilla Minecraft enchantment, and will gain special effects based on which ones they have.
 
 ## Basics
 ### Wands
