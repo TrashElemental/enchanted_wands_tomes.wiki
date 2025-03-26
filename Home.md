@@ -70,6 +70,8 @@ When the teleport effect (Swift Sneak, Soul Speed) and dash effect (Riptide, Pie
 ## Mod Compatibility
 Enchanted Wands & Tomes adds unique wands and tomes for several mods, with many more planned, that can be crafted using items and methods from those mods. Most of these wands have effects pre-built into them, and some have unique special effects. Compat wands and tomes will only appear in the Wands & Tomes creative mode tab if the corresponding mod is installed. Below is a list of mods that have wands and tomes added using their materials, as well as a list of mods that have their enchantments added to tags that allow them to grant effects to wands and tomes.
 
+Enchanted Wands & Tomes also gives all its wands the Wand moveset from Better Combat if that mod is installed. If you were wanting to use your wand as a melee weapon for some reason.
+
 <details>
   <summary>List of modded material wands and tomes</summary>
 
