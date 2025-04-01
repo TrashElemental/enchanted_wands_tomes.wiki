@@ -101,6 +101,8 @@ Enchanted Wands & Tomes also gives all its wands the Wand moveset from Better Co
 * Biome Makeover (Illunite)
 * Blaze Gear (Brimsteel)
 * Various (Silver)
+* Alex's Caves (One for each current cave)
+* Roots Classic (Living)
 
 ...And more to come!
 
@@ -124,6 +126,9 @@ Enchanted Wands & Tomes also gives all its wands the Wand moveset from Better Co
 * Enlightened End
 * Fins and Tails
 * Alex's Mobs
+* Majrusz's Enchantments
+* Apotheosis / Apothic Enchanting
+* Incantationem
 
 ...And more to come!
 
