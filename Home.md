@@ -62,8 +62,9 @@ Gives the user Absorption.
 * Blast Protection, Sweeping Edge, Thorns, Sharpness, Power, Breach (Tome) - 
 Causes targets within the knockback range to take damage.
 
-* Special Interaction - 
-When the teleport effect (Swift Sneak, Soul Speed) and dash effect (Riptide, Piercing) are both on a tome, you will not dash, but instead deal damage to each entity in the path of your teleport.
+* Special Interactions 
+* When the teleport effect (Swift Sneak, Soul Speed) and dash effect (Riptide, Piercing) are both on a tome, you will not dash, but instead deal damage to each entity in the path of your teleport.
+* When the teleport effect and launch effect are both on a tome, you can teleport in any direction you look, including straight up and down. The teleport will try its best to avoid stranding you past bedrock and out of bounds, meaning it may behave strangely near the bottom or top of the world.
   
 </details>
 
