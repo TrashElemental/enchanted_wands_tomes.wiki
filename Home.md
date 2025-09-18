@@ -23,11 +23,11 @@ For wands, ignites hit targets. For tomes, gives the user fire protection, and i
 * Curse of Binding, Frost Walker - 
 For wands, inflicts freezing on the target, which slows them and deals damage over time. For tomes, partially freezes the user, giving them resistance, but slowing them. Also freezes nearby water for a short time.
 * Mending, Unbreaking - 
-For wands, heals hit targets. For tomes, heals the user.
+For wands, you can crouch while shooting to fire a healing projectile, rather than a harming one. For tomes, heals the user.
 * Knockback, Punch - 
 Increases knockback of wand projectiles and the knockback effect of tomes.
 * Feather Falling, Wind Burst, Density - 
-For wands, inflicts Levitation on hit entities. For tomes, grants a short burst of upwards momentum and a scaling amount of Feather Falling.
+For wands, inflicts Levitation on hit entities. For tomes, grants a short burst of upwards momentum and a scaling amount of Feather Falling. Crouch to avoid activating this effect. 
 * Luck of the Sea, Looting, Fortune - 
 For wands, hit targets may drop loot from their loot tables. For tomes, grants the user Luck.
 * Multishot, Infinity - 
@@ -46,9 +46,9 @@ The following effects are not all shared between wands and tomes:
 * Curse of Vanishing (Wand) - 
 Has a chance to instantly remove a hit target that scales with the target's health. For boss entities and players, this effect instead deals a tremendous amount of damage when it activates.
 * Soul Speed, Swift Sneak (Tome) - 
-Causes the user to teleport a short distance in the direction they're looking, and grants a brief period of invisibility.
+Causes the user to teleport a short distance in the direction they're looking, and grants a brief period of invisibility. Crouch to avoid teleporting. 
 * Riptide, Piercing (Tome) - 
-Causes the user to perform a dash attack in the direction they're looking.
+Causes the user to perform a dash attack in the direction they're looking. Crouch to avoid dashing. 
 * Soul Speed, Swift Sneak, Projectile Protection, Piercing, Riptide (Wand) -
 Increases the movement speed of the projectile, and by extension, its effective range. 
 * Thorns, Sharpness, Power (Wand) -
